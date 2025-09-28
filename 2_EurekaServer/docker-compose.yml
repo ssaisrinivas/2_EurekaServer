@@ -1,0 +1,21 @@
+version: '3.8'
+
+#Spring Boot Eureka Server
+
+services:
+
+#Spring Boot Eureka Server
+  eureka-server-service:
+    build:
+#      context: ../../2_EurekaServer
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8761:8761" 
+    networks:
+      - backend
+    restart: unless-stopped
+
+networks:
+  backend:
+    driver: bridge 

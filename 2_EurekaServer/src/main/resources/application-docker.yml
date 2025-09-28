@@ -1,0 +1,20 @@
+spring:
+ application:
+  name: eureka-server-service
+
+ config:
+  import: optional:configserver:http://config-server:8086
+  
+server:
+ port: 8761
+
+
+
+
+
+#
+#eureka.client.register-with-eureka=false
+#eureka.client.fetch-registry=false
+#
+#management.endpoints.web.exposure.include=shutdown
+#management.endpoint.shutdown.access=unrestricted
